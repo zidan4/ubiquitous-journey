@@ -2,7 +2,7 @@ target_mac = get_mac(target_ip)
 
 if target_mac is None:
   print "[!!!] Failed to get target MAC. Exiting."
-  sys.exit(0) 
+  sys.exit(0)
 else:
   print "[*] Target %s is at %s" % (target_ip,target_mac)
 # start poison thread
